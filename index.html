@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SITUS DI BLOKIR</title>
+
+    <style>
+        body {
+            margin: 0;
+            width: 100vw;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background: #0d0d0d;
+            overflow: hidden;
+            font-family: Arial, sans-serif;
+        }
+
+        img {
+            max-width: 100%;
+            max-height: 70%;
+            object-fit: contain;
+            margin-bottom: 20px;
+        }
+
+        /* Container text berjalan */
+        .marquee {
+            width: 100%;
+            overflow: hidden;
+            white-space: nowrap;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            padding: 10px 0;
+        }
+
+        /* Text */
+        .marquee span {
+            display: inline-block;
+            padding-left: 100%;
+            animation: marquee 15s linear infinite;
+            color: #ff0000;
+            font-size: 18px;
+            letter-spacing: 1px;
+        }
+
+        @keyframes marquee {
+            from {
+                transform: translateX(0);
+            }
+            to {
+                transform: translateX(-100%);
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Gambar -->
+    <img src="blokir.png" alt="Gambar Tengah">
+
+    <!-- Text Berjalan -->
+    <div class="marquee">
+        <span>
+            🚫 SITUS DI BLOKIR • UNDANG UNDANG NOMOR 19 TAHUN 2016 PASAL 40 (2A) DAN (2B) TENTANG INFORMASI TRANSAKSI DAN ELEKTRONIK 🚫
+        </span>
+    </div>
+
+</body>
+</html>
